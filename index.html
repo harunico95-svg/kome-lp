@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>米粉ナチュラルおやつアドバイザー認定講座 | 教室開業伴奏サポート付き特別受講</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --beige: #fce8ed;
+      --beige-dark: #f8d5de;
+      --beige-mid: #f0c4ce;
+      --green: #7aab82;
+      --green-dark: #4f8058;
+      --green-light: #b8d9bc;
+      --brown: #a07860;
+      --brown-dark: #7a4f40;
+      --brown-light: #d4a898;
+      --cream: #fff5f7;
+      --text: #5a3038;
+      --text-light: #8a5c60;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, #fef4f6 0%, #fce9ef 40%, #e8f5ea 100%);
+      padding: 60px 20px 70px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 250px;
+      height: 250px;
+      background: radial-gradient(circle, rgba(252,233,239,0.6) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      left: -40px;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(184,217,188,0.35) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: bold;
+      padding: 6px 20px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-size: clamp(22px, 5vw, 36px);
+      font-weight: bold;
+      color: var(--brown-dark);
+      line-height: 1.5;
+      margin-bottom: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 span {
+      color: var(--green-dark);
+    }
+
+    .hero-sub {
+      font-size: clamp(14px, 3vw, 18px);
+      color: var(--text-light);
+      margin-bottom: 28px;
+    }
+
+    .hero-tagline {
+      display: inline-block;
+      background: var(--white);
+      border: 2px solid var(--brown-light);
+      border-radius: 12px;
+      padding: 16px 28px;
+      font-size: clamp(15px, 3vw, 18px);
+      font-weight: bold;
+      color: var(--brown-dark);
+      margin-bottom: 32px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      color: var(--white);
+      font-size: clamp(16px, 3.5vw, 20px);
+      font-weight: bold;
+      padding: 18px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(90,122,94,0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+      letter-spacing: 0.05em;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 26px rgba(90,122,94,0.45);
+    }
+
+    /* ===== SECTION COMMON ===== */
+    .section {
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      display: inline-block;
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 14px;
+      border-radius: 12px;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(20px, 4.5vw, 28px);
+      font-weight: bold;
+      color: var(--brown-dark);
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .section-title span {
+      color: var(--green-dark);
+      border-bottom: 3px solid var(--green-light);
+      padding-bottom: 2px;
+    }
+
+    .divider {
+      width: 50px;
+      height: 3px;
+      background: linear-gradient(to right, var(--green), var(--brown-light));
+      border-radius: 2px;
+      margin: 0 auto 32px;
+    }
+
+    /* ===== FOR WHOM ===== */
+    .for-whom-bg {
+      background: linear-gradient(to bottom, var(--beige), var(--cream));
+    }
+
+    .for-whom-inner {
+      text-align: center;
+    }
+
+    .checklist {
+      list-style: none;
+      text-align: left;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .checklist li {
+      padding: 12px 16px 12px 48px;
+      position: relative;
+      border-bottom: 1px solid var(--beige-mid);
+      font-size: clamp(14px, 3vw, 16px);
+      color: var(--text);
+    }
+
+    .checklist li::before {
+      content: '✓';
+      position: absolute;
+      left: 14px;
+      top: 12px;
+      color: var(--green);
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .checklist li:last-child {
+      border-bottom: none;
+    }
+
+    /* ===== ABOUT COURSE ===== */
+    .about-course-bg {
+      background: var(--white);
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, var(--beige) 0%, #dff0e2 100%);
+      border-left: 4px solid var(--green);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-box p {
+      font-size: clamp(14px, 3vw, 16px);
+      line-height: 1.9;
+    }
+
+    .brand-box {
+      background: var(--beige);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-top: 28px;
+    }
+
+    .brand-box h3 {
+      font-size: clamp(16px, 3.5vw, 20px);
+      color: var(--brown-dark);
+      margin-bottom: 16px;
+    }
+
+    .brand-list {
+      list-style: none;
+    }
+
+    .brand-list li {
+      padding: 8px 0 8px 28px;
+      position: relative;
+      font-size: clamp(13px, 2.8vw, 15px);
+      border-bottom: 1px dashed var(--beige-mid);
+    }
+
+    .brand-list li::before {
+      content: '🌿';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      font-size: 14px;
+    }
+
+    .brand-list li:last-child {
+      border-bottom: none;
+    }
+
+    /* ===== PROBLEMS ===== */
+    .problems-bg {
+      background: linear-gradient(to bottom, var(--cream), var(--beige));
+    }
+
+    .problem-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+      border-left: 3px solid var(--brown-light);
+      font-size: clamp(14px, 3vw, 15px);
+      box-shadow: 0 2px 8px rgba(139,111,71,0.08);
+    }
+
+    /* ===== 4 STEPS ===== */
+    .steps-bg {
+      background: var(--white);
+    }
+
+    .step-cards {
+      display: grid;
+      gap: 16px;
+    }
+
+    .step-card {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: var(--beige);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .step-number {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .step-content h3 {
+      font-size: clamp(15px, 3.2vw, 17px);
+      color: var(--brown-dark);
+      margin-bottom: 6px;
+    }
+
+    .step-content p {
+      font-size: clamp(13px, 2.8vw, 15px);
+      color: var(--text-light);
+      line-height: 1.7;
+    }
+
+    /* ===== 3 POWERS ===== */
+    .powers-bg {
+      background: linear-gradient(to bottom, var(--beige), var(--cream));
+    }
+
+    .power-section {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(90,122,94,0.1);
+    }
+
+    .power-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .power-num {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      background: var(--green);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .power-title h3 {
+      font-size: clamp(15px, 3.2vw, 18px);
+      color: var(--brown-dark);
+      font-weight: bold;
+    }
+
+    .power-section p {
+      font-size: clamp(13px, 2.8vw, 15px);
+      color: var(--text-light);
+      line-height: 1.8;
+    }
+
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .recipe-tag {
+      background: var(--beige);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      color: var(--brown);
+      text-align: center;
+      border: 1px solid var(--beige-mid);
+    }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonials-bg {
+      background: var(--white);
+    }
+
+    .testimonial-card {
+      background: var(--beige);
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .testimonial-card::before {
+      content: '"';
+      font-size: 60px;
+      color: var(--green-light);
+      position: absolute;
+      top: 8px;
+      left: 16px;
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+
+    .testimonial-text {
+      font-size: clamp(14px, 3vw, 15px);
+      color: var(--text);
+      line-height: 1.8;
+      margin-top: 24px;
+    }
+
+    .testimonial-name {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--text-light);
+      font-weight: bold;
+    }
+
+    .dummy-note {
+      background: #fff3cd;
+      border: 1px dashed #c8a000;
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: #856404;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    /* ===== FLOW ===== */
+    .flow-bg {
+      background: linear-gradient(to bottom, var(--cream), var(--beige));
+    }
+
+    .flow-timeline {
+      position: relative;
+      padding-left: 24px;
+    }
+
+    .flow-timeline::before {
+      content: '';
+      position: absolute;
+      left: 10px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--green), var(--brown-light));
+    }
+
+    .flow-item {
+      position: relative;
+      margin-bottom: 28px;
+    }
+
+    .flow-item::before {
+      content: '';
+      position: absolute;
+      left: -18px;
+      top: 8px;
+      width: 12px;
+      height: 12px;
+      background: var(--green);
+      border-radius: 50%;
+      border: 2px solid var(--white);
+      box-shadow: 0 0 0 2px var(--green);
+    }
+
+    .flow-month {
+      font-size: 12px;
+      font-weight: bold;
+      color: var(--green-dark);
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+
+    .flow-title {
+      font-size: clamp(14px, 3vw, 16px);
+      font-weight: bold;
+      color: var(--brown-dark);
+      margin-bottom: 6px;
+    }
+
+    .flow-desc {
+      font-size: clamp(13px, 2.8vw, 14px);
+      color: var(--text-light);
+      line-height: 1.7;
+    }
+
+    .flow-goal {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      color: var(--white);
+      border-radius: 12px;
+      padding: 16px 20px;
+      text-align: center;
+      font-weight: bold;
+      font-size: clamp(15px, 3.2vw, 18px);
+      margin-top: 8px;
+    }
+
+    /* ===== ABOUT YUKIKO ===== */
+    .about-bg {
+      background: var(--white);
+    }
+
+    .about-card {
+      background: var(--beige);
+      border-radius: 20px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .about-avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--green-light), var(--beige));
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 50px;
+      border: 4px solid var(--white);
+      box-shadow: 0 4px 12px rgba(90,122,94,0.2);
+    }
+
+    .about-name {
+      font-size: clamp(18px, 4vw, 24px);
+      font-weight: bold;
+      color: var(--brown-dark);
+      margin-bottom: 4px;
+    }
+
+    .about-role {
+      font-size: 13px;
+      color: var(--green-dark);
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+
+    .about-text {
+      font-size: clamp(13px, 2.8vw, 15px);
+      color: var(--text-light);
+      line-height: 1.9;
+      text-align: left;
+    }
+
+    /* ===== FAQ ===== */
+    .faq-bg {
+      background: linear-gradient(to bottom, var(--beige), var(--cream));
+    }
+
+    .faq-item {
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: 0 2px 8px rgba(139,111,71,0.07);
+    }
+
+    .faq-q {
+      padding: 16px 20px;
+      font-size: clamp(14px, 3vw, 15px);
+      font-weight: bold;
+      color: var(--brown-dark);
+      cursor: pointer;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      user-select: none;
+    }
+
+    .faq-q-label {
+      flex-shrink: 0;
+      background: var(--green);
+      color: var(--white);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .faq-q-text {
+      flex: 1;
+    }
+
+    .faq-a {
+      padding: 0 20px 16px 20px;
+      font-size: clamp(13px, 2.8vw, 14px);
+      color: var(--text-light);
+      line-height: 1.8;
+      border-top: 1px solid var(--beige-mid);
+      padding-top: 14px;
+    }
+
+    .faq-a-label {
+      display: inline-block;
+      color: var(--green-dark);
+      font-weight: bold;
+      margin-right: 8px;
+    }
+
+    /* ===== PRICE ===== */
+    .price-bg {
+      background: linear-gradient(135deg, #7a4f40 0%, #5a3028 100%);
+    }
+
+    .price-section {
+      padding: 60px 20px;
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .price-label {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 16px;
+      border-radius: 12px;
+      letter-spacing: 0.1em;
+      margin-bottom: 14px;
+    }
+
+    .price-title {
+      font-size: clamp(16px, 3.5vw, 20px);
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 6px;
+      line-height: 1.6;
+    }
+
+    .price-amount {
+      font-size: clamp(40px, 9vw, 64px);
+      font-weight: bold;
+      color: var(--white);
+      margin: 16px 0 8px;
+      line-height: 1;
+    }
+
+    .price-amount small {
+      font-size: 20px;
+    }
+
+    .price-note {
+      font-size: 14px;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 24px;
+    }
+
+    .price-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .price-badge {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .cta-button-white {
+      display: inline-block;
+      background: var(--white);
+      color: var(--brown-dark);
+      font-size: clamp(16px, 3.5vw, 20px);
+      font-weight: bold;
+      padding: 18px 44px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+      transition: transform 0.2s, box-shadow 0.2s;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .cta-button-white:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+    }
+
+    .cta-sub {
+      font-size: 12px;
+      color: rgba(255,255,255,0.65);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--text);
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 12px;
+    }
+
+    /* ===== STICKY CTA ===== */
+    .sticky-cta {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 100;
+      display: none;
+    }
+
+    .sticky-cta.show {
+      display: block;
+    }
+
+    .sticky-cta a {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: bold;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(90,122,94,0.5);
+      white-space: nowrap;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 600px) {
+      .recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .step-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .flow-timeline {
+        padding-left: 20px;
+      }
+    }
+
+    /* ===== UTILITIES ===== */
+    .text-center { text-align: center; }
+    .mt-8 { margin-top: 8px; }
+    .mt-16 { margin-top: 16px; }
+    .mt-24 { margin-top: 24px; }
+    .mb-8 { margin-bottom: 8px; }
+
+    .leaf-divider {
+      text-align: center;
+      font-size: 20px;
+      color: var(--green-light);
+      margin: 12px 0 24px;
+      letter-spacing: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-badge">2026年4月 人数限定・期間限定募集</div>
+    <h1>
+      <span>米粉ナチュラルおやつ</span><br>
+      アドバイザー認定講座
+    </h1>
+    <p class="hero-sub">受講期間6ヶ月 ／ <strong style="color: var(--brown-dark); font-size: 1.15em; background: rgba(255,255,255,0.6); padding: 2px 10px; border-radius: 6px;">教室開業伴奏サポート付き特別受講</strong></p>
+    <div class="hero-tagline">
+      🌾 ６ヶ月後、あなたも米粉お菓子教室の先生に。
+    </div>
+    <br>
+    <a href="#price" class="cta-button">▶ 詳細・お申し込みを見る</a>
+    <div style="margin-top: 32px;">
+      <img src="images/sweets-all.jpg" alt="米粉スイーツ一式" style="width: 100%; max-width: 700px; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.15);">
+    </div>
+  </section>
+
+  <!-- ===== IMAGE BANNER 1 ===== -->
+  <div style="background: var(--beige); padding: 0;">
+    <img src="images/step-banner.png" alt="失敗しないステップ" style="width: 100%; display: block;">
+  </div>
+
+  <!-- ===== IMAGE BANNER 2 ===== -->
+  <div style="background: var(--cream); padding: 24px 20px; text-align: center;">
+    <img src="images/chocolate-mousse.jpg" alt="チョコレートムースケーキ" style="width: 100%; max-width: 800px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); display: block; margin: 0 auto;">
+  </div>
+
+  <!-- ===== FOR WHOM ===== -->
+  <div class="for-whom-bg">
+    <div class="section for-whom-inner">
+      <div class="section-label">こんな方におすすめ</div>
+      <h2 class="section-title">こんな気持ち、ありませんか？</h2>
+      <div class="divider"></div>
+      <ul class="checklist">
+        <li>教室を始めたいけど、最初の一歩が踏み出せない</li>
+        <li>「私なんかがお金をもらっていいの？」と思っている</li>
+        <li>教室の始め方がわからない</li>
+        <li>集客できるか不安</li>
+        <li>インスタの投稿のやり方がわからない</li>
+        <li>周りは色々やっているのに、自分は何もできていないと焦っている</li>
+        <li>パートで稼ぐより、本当は自分の教室で働きたい</li>
+        <li>子どもの幼稚園・学校に合わせて、自宅で仕事したい</li>
+        <li>米粉のお菓子を作っているけど、失敗することもある</li>
+        <li>自信を持って人に教えられるレシピと知識が欲しい</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== IMAGE: cookie ===== -->
+  <div style="background: var(--beige-dark); padding: 0;">
+    <img src="images/cookie.jpg" alt="米粉クッキー" style="width: 100%; max-height: 400px; object-fit: cover; display: block;">
+  </div>
+
+  <!-- ===== PROBLEMS ===== -->
+  <div class="problems-bg">
+    <div class="section">
+      <div class="section-label">こんなお悩みも</div>
+      <h2 class="section-title"><span>米粉に挑戦したけど…</span><br>うまくいかないことありませんか？</h2>
+      <div class="divider"></div>
+      <div class="problem-card">作ってみたけど失敗する。なぜ失敗するのか分からない。</div>
+      <div class="problem-card">家族に「美味しくない」「いつも同じものばかり」と言われる。</div>
+      <div class="problem-card">自分の教室をスタートしたばかり。メニューを増やしたい。</div>
+      <div class="problem-card">米粉パン教室をしていて、「お菓子もやってほしい」とリクエストが多い。</div>
+      <div class="problem-card">通いたいけど、遠い・子連れ・時間がないと通えない。</div>
+      <div class="problem-card">お菓子の資格を取ったけど、うまく活かせていない。</div>
+      <div style="background: linear-gradient(135deg, var(--beige) 0%, #dff0e2 100%); border-radius: 14px; padding: 20px 22px; margin-top: 24px; text-align: center;">
+        <p style="font-size: clamp(15px, 3.2vw, 18px); font-weight: bold; color: var(--brown-dark);">
+          そんな方にぴったりなのが、<br>
+          オンラインで学べる<br>
+          <span style="color: var(--green-dark);">「米粉ナチュラルおやつアドバイザー認定講座」</span>です。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== IMAGE: muffin ===== -->
+  <div style="background: var(--white); padding: 0;">
+    <img src="images/muffin.jpg" alt="米粉マフィン" style="width: 100%; max-height: 400px; object-fit: cover; display: block;">
+  </div>
+
+  <!-- ===== ABOUT COURSE ===== -->
+  <div class="about-course-bg">
+    <div class="section">
+      <div class="section-label">講座について</div>
+      <h2 class="section-title">「米粉ナチュラルおやつ<small>Ⓡ</small>」とは？</h2>
+      <div class="divider"></div>
+      <div class="highlight-box">
+        <p>
+          ヴィーガンスイーツ講師歴15年の<strong>岡田ゆきこ</strong>が作り出す、完全オリジナルレシピ。<br>
+          失敗しない作り方と今すぐ使えるレシピで、自信を持って家族やお客様に<strong>米粉のおやつを作れるようになる</strong>講座です。
+        </p>
+      </div>
+      <div class="brand-box">
+        <h3>🌾 特徴</h3>
+        <ul class="brand-list">
+          <li>小麦・卵・乳製品・白砂糖<strong>不使用</strong></li>
+          <li>子どもも大人も一緒に楽しめる米粉のスイーツ・おやつ</li>
+          <li>海外・全国に<strong>600名以上</strong>の米粉ナチュラルおやつアドバイザーを輩出</li>
+          <li>教室開業・ゼロ→イチ達成の<strong>実績者多数</strong></li>
+          <li>初心者でも安心の動画＋オンライン充実サポート</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== IMAGE: roll-cake ===== -->
+  <div style="padding: 0;">
+    <img src="images/roll-cake.jpg" alt="米粉ロールケーキ" style="width: 100%; max-height: 400px; object-fit: cover; display: block;">
+  </div>
+
+  <!-- ===== 4 STEPS ===== -->
+  <div class="steps-bg" style="background: linear-gradient(to bottom, var(--white), var(--beige));">
+    <div class="section">
+      <div class="section-label">学び方</div>
+      <h2 class="section-title">しっかり学べる<span>４ステップ</span></h2>
+      <div class="divider"></div>
+      <div class="step-cards">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>米粉の基本</h3>
+            <p>米粉の基本と食材の選び方を学ぶ</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>実践的な組み合わせ</h3>
+            <p>米粉と他の食材の組み合わせを実践する</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>失敗からの学び</h3>
+            <p>失敗を分析し、改善する能力を身につける</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>継続的な学習</h3>
+            <p>卒業後は応用レベルで学べるアカデミーに特別価格で受講可</p>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top: 28px; text-align: center;">
+        <img src="images/step-learn.png" alt="しっかり学べる" style="width: 100%; max-width: 800px; border-radius: 12px; display: block; margin: 0 auto;">
+      </div>
+
+      <div style="background: var(--beige); border-radius: 14px; padding: 20px 22px; margin-top: 24px;">
+        <p style="font-size: clamp(13px, 2.8vw, 15px); color: var(--text); line-height: 1.9;">
+          「ちゃんと、私にもできた！できる！」という体験を。<br>
+          講師歴15年の岡田ゆきこが実際に体験してきた実践型ノウハウを伝授。<br><br>
+          ただレシピ通りに作るのではなく、<strong>「なぜそうなるのか」を理解する論理的思考力</strong>と、<strong>継続できる教室にするためのノウハウ</strong>を大切にしています。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 3 POWERS ===== -->
+  <div class="powers-bg">
+    <div class="section">
+      <div class="section-label">身につく力</div>
+      <h2 class="section-title">この講座で身につく<span>３つの力</span></h2>
+      <div class="divider"></div>
+
+      <div class="power-section">
+        <div class="power-title">
+          <div class="power-num">1</div>
+          <h3>再現性の高い米粉ナチュラルおやつが作れる</h3>
+        </div>
+        <p>20種類のレシピを学びながら、米粉ヴィーガン製菓理論を習得。正しく・美味しく・簡単に、誰にでも作れる力を身につけます。</p>
+        <div class="recipe-grid">
+          <div class="recipe-tag">米粉マフィン</div>
+          <div class="recipe-tag">ふわふわマフィン</div>
+          <div class="recipe-tag">型抜きクッキー</div>
+          <div class="recipe-tag">豆乳ぷるぷるプリン</div>
+          <div class="recipe-tag">米粉パウンドケーキ</div>
+          <div class="recipe-tag">ケーク・サレ</div>
+          <div class="recipe-tag">米粉ロールケーキ</div>
+          <div class="recipe-tag">豆腐クリーム</div>
+          <div class="recipe-tag">チョコムースケーキ</div>
+          <div class="recipe-tag">米粉蒸しパン</div>
+          <div class="recipe-tag">みたらし団子</div>
+          <div class="recipe-tag">ナッツドロップクッキー</div>
+          <div class="recipe-tag">ガトーショコラ</div>
+          <div class="recipe-tag">オートミールスコーン</div>
+          <div class="recipe-tag">米粉パンケーキ</div>
+          <div class="recipe-tag">SOYなめらかプリン</div>
+          <div class="recipe-tag">…全20種類</div>
+        </div>
+        <p style="font-size: 12px; margin-top: 10px; color: var(--text-light);">※＊印はナッツフリーレシピ</p>
+        <div style="margin-top: 16px; text-align: center;">
+          <img src="images/sweets-all.jpg" alt="米粉スイーツ一式" style="width: 100%; border-radius: 10px; object-fit: cover; max-height: 320px;">
+        </div>
+      </div>
+
+      <div class="power-section">
+        <div class="power-title">
+          <div class="power-num">2</div>
+          <h3>米粉ヴィーガンスイーツ製菓理論™の基礎を学べる</h3>
+        </div>
+        <p>「なぜそうなるのか？」という理論を理解できるようになることで、<strong>失敗しないノウハウ</strong>を習得。オリジナルレシピの開発もできるようになります。米粉や食材の知識もしっかり学べます。</p>
+      </div>
+
+      <div class="power-section">
+        <div class="power-title">
+          <div class="power-num">3</div>
+          <h3>自分の教室を開講できる</h3>
+        </div>
+        <p>
+          講座で学ぶレシピは全て<strong>商用利用可能</strong>。レシピのアレンジも自由。ご自身のお教室や販売に使っていただけます。<br><br>
+          講座修了後もサポートLINEで質問可能。協会などのシステムではないので、<strong>年会費などは一切不要</strong>です。
+        </p>
+        <div style="margin-top: 16px; text-align: center;">
+          <img src="images/lesson.jpg" alt="レッスン風景" style="width: 100%; border-radius: 10px; object-fit: cover; max-height: 320px;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <div class="testimonials-bg">
+    <div class="section">
+      <div class="section-label">受講生の声</div>
+      <h2 class="section-title">受講生からの<span>メッセージ</span></h2>
+      <div class="divider"></div>
+      <img src="images/voice-1.png" alt="受講生の声1" style="width: 100%; display: block; border-radius: 12px; margin-bottom: 16px;">
+      <img src="images/voice-2.png" alt="受講生の声2" style="width: 100%; display: block; border-radius: 12px; margin-bottom: 16px;">
+      <img src="images/voice-3.png" alt="受講生の声3" style="width: 100%; display: block; border-radius: 12px; margin-bottom: 16px;">
+      <img src="images/voice-4.png" alt="受講生の声4" style="width: 100%; display: block; border-radius: 12px; margin-bottom: 16px;">
+      <img src="images/voice-5.png" alt="受講生の声5" style="width: 100%; display: block; border-radius: 12px; margin-bottom: 16px;">
+      <img src="images/voice-6.png" alt="受講生の声6" style="width: 100%; display: block; border-radius: 12px; margin-bottom: 16px;">
+      <div style="text-align: center; margin-top: 8px;">
+        <img src="images/satisfaction.png" alt="満足度" style="width: 100%; max-width: 700px; border-radius: 12px; display: block; margin: 0 auto;">
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== COURSE CONTENT ===== -->
+  <div style="background: linear-gradient(to bottom, var(--beige), var(--white));">
+    <div class="section">
+      <div class="section-label">受講内容</div>
+      <h2 class="section-title">講座の<span>内容・サポート</span></h2>
+      <div class="divider"></div>
+      <div style="background: var(--white); border-radius: 16px; padding: 24px 22px; box-shadow: 0 3px 12px rgba(90,122,94,0.1);">
+        <ul style="list-style: none;">
+          <li style="padding: 12px 0; border-bottom: 1px dashed var(--beige-mid); display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--green); font-size: 18px; flex-shrink: 0;">📅</span>
+            <span><strong>受講期間</strong>：6ヶ月（延長申請でプラス6ヶ月延長可能）</span>
+          </li>
+          <li style="padding: 12px 0; border-bottom: 1px dashed var(--beige-mid); display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--green); font-size: 18px; flex-shrink: 0;">🎥</span>
+            <span><strong>受講スタイル</strong>：動画で好きな時間に何度でも学べる（ライブ授業なし）</span>
+          </li>
+          <li style="padding: 12px 0; border-bottom: 1px dashed var(--beige-mid); display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--green); font-size: 18px; flex-shrink: 0;">🍪</span>
+            <span><strong>レシピ</strong>：基本から応用まで全20レシピ＋座学付き</span>
+          </li>
+          <li style="padding: 12px 0; border-bottom: 1px dashed var(--beige-mid); display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--green); font-size: 18px; flex-shrink: 0;">💬</span>
+            <span><strong>課題・質問</strong>：個別チャットで課題提出、サポートLINEでも質問し放題</span>
+          </li>
+          <li style="padding: 12px 0; display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--green); font-size: 18px; flex-shrink: 0;">📱</span>
+            <span><strong>修了後</strong>：サポートLINEでいつでも質問可能</span>
+          </li>
+        </ul>
+      </div>
+      <div style="text-align: center; margin-top: 24px;">
+        <img src="images/study.png" alt="受講イメージ" style="width: 100%; max-width: 700px; border-radius: 12px; display: block; margin: 0 auto;">
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FLOW ===== -->
+  <div class="flow-bg">
+    <div class="section">
+      <div style="text-align: center; margin-bottom: 20px;">
+        <span style="display: inline-block; background: linear-gradient(135deg, var(--beige) 0%, #fce0e8 100%); color: var(--brown-dark); font-size: clamp(16px, 3.5vw, 20px); font-weight: bold; padding: 12px 28px; border-radius: 50px; border: 2px solid var(--brown-light); letter-spacing: 0.05em;">✨ 今回限りのスペシャルサポート！✨</span>
+      </div>
+      <div class="section-label">6ヶ月の歩み</div>
+      <h2 class="section-title">教室開業伴奏サポートの<span>進め方</span></h2>
+      <div class="divider"></div>
+      <div class="flow-timeline">
+        <div class="flow-item">
+          <div class="flow-month">① お申し込み</div>
+          <div class="flow-title">受講スタート</div>
+          <div class="flow-desc">動画ガイダンスで受講方法を確認。レシピ動画を見て、作って、課題提出。質問はLINEで常時受付。</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-month">1ヶ月目（開始〜10日以内）</div>
+          <div class="flow-title">初回個別面談（Zoom 40分）</div>
+          <div class="flow-desc">現在地を確認。認定講座の進め方アドバイス＋教室開業へ向けたロードマップ作成。</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-month">2ヶ月目</div>
+          <div class="flow-title">「なぜ教室をしたいのか？」言語化</div>
+          <div class="flow-desc">自分の強みを知るワーク。振り返りシートで行動をチェック、次のアクションプランを作る。</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-month">3ヶ月目</div>
+          <div class="flow-title">教室のターゲット・コンセプト設計</div>
+          <div class="flow-desc">振り返りシートで行動をチェック。次のアクションプランを作る（LINEで常時サポート）。</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-month">4ヶ月目</div>
+          <div class="flow-title">インスタ設計＋レッスン構築（Zoom 30分）</div>
+          <div class="flow-desc">振り返りシートで行動をチェック。インスタの設計とレッスン内容を整えていく。</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-month">5ヶ月目</div>
+          <div class="flow-title">インスタ発信＆教室開業準備</div>
+          <div class="flow-desc">振り返りシートで行動をチェック。実際に発信しながら開業へ向けて準備を進める。</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-month">6ヶ月目</div>
+          <div class="flow-title">インスタ集客＆レッスン実践準備（Zoom 30分）</div>
+          <div class="flow-desc">振り返りシートで行動をチェック。教室の実践準備を整える。</div>
+        </div>
+        <div class="flow-goal">
+          🎉 認定講座終了！教室開業おめでとうございます！
+        </div>
+      </div>
+      <div style="background: var(--white); border-radius: 12px; padding: 16px 18px; margin-top: 20px; font-size: 13px; color: var(--text-light); line-height: 1.8;">
+        ※ サポート内容は各受講生さんの状況によって変更になる場合があります。<br>
+        ※ 個別Zoomは合計3回（40分×1回、30分×2回）を予定。<br>
+        ※ 教室開業伴奏サポートは、受講生さんのやりたいことをサポートする内容であり、教室開業・集客を保証するものではありません。
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT YUKIKO ===== -->
+  <div class="about-bg">
+    <div class="section">
+      <div class="section-label">講師紹介</div>
+      <h2 class="section-title text-center">講師 <span>岡田由貴子</span> について</h2>
+      <div class="divider"></div>
+      <div class="about-card">
+        <div style="margin: 0 auto 16px; width: 140px; height: 140px; border-radius: 50%; overflow: hidden; border: 4px solid var(--white); box-shadow: 0 4px 12px rgba(90,122,94,0.2);">
+          <img src="images/profile.jpg" alt="岡田由貴子" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="about-name">岡田 由貴子</div>
+        <div class="about-role">米粉✖️植物性スイーツアカデミー™️ 主宰</div>
+        <p class="about-text">
+          三重県出身、愛知県一宮市在住。旦那と高校1年生の息子の3人暮らし。<br><br>
+          大学卒業後、商社勤務を経て結婚。旦那さんの海外赴任に帯同し退職。帰国後に第1子を出産し、妊娠・出産を機に<strong>「食の大切さ」</strong>に気づき、マクロビオティックを学ぶ。<br><br>
+          パティシエ経験なしから、2011年に<strong>harunico マクロビスイーツ教室</strong>を起業。今年で<strong>講師歴15年目</strong>を迎える。
+        </p>
+        <div style="background: var(--white); border-radius: 12px; padding: 16px 18px; margin-top: 20px; text-align: left;">
+          <p style="font-size: 13px; font-weight: bold; color: var(--green-dark); margin-bottom: 10px;">実績・経歴</p>
+          <ul style="list-style: none; font-size: clamp(13px, 2.8vw, 14px); color: var(--text-light); line-height: 2;">
+            <li>🌿 受講生のべ <strong>1,300名以上</strong></li>
+            <li>🌿 米粉ナチュラルおやつ®アドバイザーを全国・海外に <strong>600名以上</strong> 輩出</li>
+            <li>🌿 岐阜県瑞穂市 子育て支援センターおやつ講師 <strong>10年間担当</strong></li>
+            <li>🌿 名古屋PTA新聞 レシピ担当</li>
+            <li>🌿 VEGANカフェスイーツ レシピ開発</li>
+            <li>🌿 カルチャーセンター講師</li>
+            <li>🌿 雑誌『Veggy』掲載</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FAQ ===== -->
+  <div class="faq-bg">
+    <div class="section">
+      <div class="section-label">よくあるご質問</div>
+      <h2 class="section-title">Q<span>&amp;</span>A</h2>
+      <div class="divider"></div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q1</span><span class="faq-q-text">お菓子作り初心者ですが、大丈夫ですか？</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>もちろん大丈夫です。むしろ初心者の方に学んでいただきたい内容です。バターをこねたり、卵でメレンゲを立てたりしないので、混ぜるだけで簡単！植物性のお菓子作りはシンプルです。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q2</span><span class="faq-q-text">特別な道具は必要ですか？</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>一般的な製菓道具（ボウル・泡だて器・ゴムへら・オーブンなど）のほかに、ブレンダーとフードプロセッサーが必要です。型も必要ですが、100円ショップのものも活用するなど、高価なものを使わずに作れるよう工夫しています。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q3</span><span class="faq-q-text">アレルギーがあります。大丈夫ですか？</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>認定講座のレシピは小麦・卵・乳製品・白砂糖不使用、動物性食品も使いません。ただしナッツを使うレシピがあります。ナッツフリーのレシピも複数学べます。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q4</span><span class="faq-q-text">動画（オンライン）受講が不安です。</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>この認定講座は予め録画した動画を見ていただくスタイルです。いつでも好きな時に、何度でも見ることができます。Zoomなどによるリアルタイムレッスンはありません。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q5</span><span class="faq-q-text">動画受講だけだと、きちんと学べるか不安です。</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>ご安心ください。工程を何度でも繰り返し見られ、質問はLINEでいつでも講師に直接できます。課題提出の際にうまくいかない点は写真や動画で提出し、一緒に改善策を考えていきます。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q6</span><span class="faq-q-text">レシピの商用利用とはどういうことですか？</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>認定講座で学んだレシピを、ご自身が開催する教室・レッスン・販売などに使っていただくことが可能です。その際に追加費用をいただくことはありません。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q7</span><span class="faq-q-text">教室など自分でやることは考えていないのですが、受講できますか？</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>はい、もちろんです。ご家庭で楽しむためにも、失敗せず美味しく作れるコツやアレンジ力を身につけることができます。今回の募集は教室開業伴奏サポート付きコースです。サポート不要な方は通常コースもありますのでお問い合わせください。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q8</span><span class="faq-q-text">他の先生のところで米粉を学んでいても受講できますか？</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>もちろんです！できること・教えられることが増えることはとっても素晴らしいことです。どの協会に属しているかや、他の先生のところで学んだことは関係なく、どなた様もご受講いただけます。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q9</span><span class="faq-q-text">子どもが小さくて受講できるか不安です。</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>お昼寝タイムや朝活など、隙間時間で学べるのが動画受講のいいところです。米粉ナチュラルおやつは混ぜるだけで簡単なので、お子様と一緒に作りながら学ぶのもおすすめです。</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-label">Q10</span><span class="faq-q-text">次回の募集はありますか？</span></div>
+        <div class="faq-a"><span class="faq-a-label">A.</span>この認定講座は空席がある時に募集させていただいているため、次回募集は未定です。今回の教室開業伴奏サポート付きは<strong>今回限りの募集</strong>となります。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PRICE ===== -->
+  <div class="price-bg" id="price">
+    <div class="price-section">
+      <div class="price-label">参加費・お申し込み</div>
+      <p class="price-title">
+        米粉ナチュラルおやつアドバイザー認定講座<br>
+        ６ヶ月教室開業伴奏サポート付き
+      </p>
+      <div class="price-amount"><small>¥</small>80,000<small>（税込）</small></div>
+      <p class="price-note">特別価格</p>
+      <div class="price-badges">
+        <span class="price-badge">人数限定</span>
+        <span class="price-badge">期間限定</span>
+        <span class="price-badge">2026年4月募集</span>
+      </div>
+      <a href="https://utage-system.com/p/23A8v4wk4zIe" target="_blank" style="display: inline-block; background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%); color: var(--white); font-size: clamp(16px, 3.5vw, 20px); font-weight: bold; padding: 18px 44px; border-radius: 50px; text-decoration: none; box-shadow: 0 6px 24px rgba(79,128,88,0.45); transition: transform 0.2s, box-shadow 0.2s; letter-spacing: 0.05em;">伴奏サポート付・お申し込みはこちら☝️</a>
+      <br>
+      <p class="cta-sub"><a href="https://lin.ee/WrW2zLW" target="_blank" style="color: rgba(255,255,255,0.85); text-decoration: underline;">お問い合わせは、公式LINEへ</a></p>
+      <p class="cta-sub" style="margin-top: 12px;"><a href="https://harunico.com/2025kno/" target="_blank" style="color: rgba(255,255,255,0.85); text-decoration: underline;">通常版「米粉ナチュラルおやつアドバイザー認定講座」ご希望の方はこちら☝️</a></p>
+      <div style="margin-top: 32px; text-align: center;">
+        <a href="https://utage-system.com/event/OUSOuJv00nNm/register" target="_blank" style="display: inline-block; background: var(--white); color: var(--green-dark); font-size: clamp(13px, 2.8vw, 15px); font-weight: bold; padding: 12px 24px; border-radius: 50px; text-decoration: none; border: 2px solid var(--green); box-shadow: 0 4px 14px rgba(79,128,88,0.2); letter-spacing: 0.03em;">
+          💻 zoomで詳しく聞きたい（個別相談）
+        </a>
+        <p style="margin-top: 14px; color: rgba(255,255,255,0.9); font-size: clamp(14px, 3vw, 16px);">zoomでお話ししましょう。お気軽にご参加くださいね😄</p>
+      </div>
+
+      <div style="margin-top: 32px;">
+        <img src="images/academy-comparison.png" alt="アカデミーとの比較" style="width: 100%; max-width: 700px; border-radius: 12px; display: block; margin: 0 auto;">
+        <div style="margin-top: 16px; text-align: center;">
+          <a href="https://harunico.com/komekoacademy/" target="_blank" style="display: inline-block; color: var(--white); font-size: clamp(15px, 3.2vw, 18px); font-weight: bold; text-decoration: underline; letter-spacing: 0.02em;">米粉✖️植物性スイーツアカデミー™️の詳細はこちら☝️</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2026 岡田由貴子 / 米粉ナチュラルおやつアドバイザー認定講座</p>
+  </footer>
+
+  <!-- ===== STICKY CTA ===== -->
+  <div class="sticky-cta" id="stickyCta">
+    <a href="#price">▶ お申し込みはこちら</a>
+  </div>
+
+  <script>
+    // Sticky CTA show/hide
+    const stickyCta = document.getElementById('stickyCta');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        stickyCta.classList.add('show');
+      } else {
+        stickyCta.classList.remove('show');
+      }
+    });
+  </script>
+
+</body>
+</html>
