@@ -12,18 +12,18 @@
     }
 
     :root {
-      --beige: #fce8ed;
-      --beige-dark: #f8d5de;
-      --beige-mid: #f0c4ce;
-      --green: #7aab82;
-      --green-dark: #4f8058;
-      --green-light: #b8d9bc;
-      --brown: #a07860;
-      --brown-dark: #7a4f40;
-      --brown-light: #d4a898;
-      --cream: #fff5f7;
-      --text: #5a3038;
-      --text-light: #8a5c60;
+      --beige: #e4f4e6;
+      --beige-dark: #d0ecd4;
+      --beige-mid: #b0d8b6;
+      --green: #4fa860;
+      --green-dark: #2e7a3e;
+      --green-light: #9fd4a8;
+      --brown: #5e8c50;
+      --brown-dark: #1e7535;
+      --brown-light: #a8d4a0;
+      --cream: #f2fbf3;
+      --text: #2a5030;
+      --text-light: #4a7855;
       --white: #ffffff;
     }
 
@@ -37,7 +37,7 @@
 
     /* ===== HERO ===== */
     .hero {
-      background: linear-gradient(135deg, #fef4f6 0%, #fce9ef 40%, #e8f5ea 100%);
+      background: linear-gradient(135deg, #e4f4e6 0%, #d0ecd4 40%, #b8e4c0 100%);
       padding: 60px 20px 70px;
       text-align: center;
       position: relative;
@@ -51,7 +51,7 @@
       right: -60px;
       width: 250px;
       height: 250px;
-      background: radial-gradient(circle, rgba(252,233,239,0.6) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(159,212,168,0.5) 0%, transparent 70%);
       border-radius: 50%;
     }
 
@@ -62,7 +62,7 @@
       left: -40px;
       width: 200px;
       height: 200px;
-      background: radial-gradient(circle, rgba(184,217,188,0.35) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(79,168,96,0.2) 0%, transparent 70%);
       border-radius: 50%;
     }
 
@@ -607,7 +607,7 @@
 
     /* ===== PRICE ===== */
     .price-bg {
-      background: linear-gradient(135deg, #7a4f40 0%, #5a3028 100%);
+      background: linear-gradient(135deg, #3aaa58 0%, #2a8845 100%);
     }
 
     .price-section {
@@ -731,6 +731,123 @@
       text-decoration: none;
       box-shadow: 0 6px 20px rgba(90,122,94,0.5);
       white-space: nowrap;
+    }
+
+    /* ===== FLOW DIAGRAM ===== */
+    .flow-diagram {
+      margin-bottom: 36px;
+    }
+
+    .flow-diagram-label {
+      text-align: center;
+      font-size: 13px;
+      font-weight: bold;
+      color: var(--green-dark);
+      margin-bottom: 14px;
+      letter-spacing: 0.05em;
+    }
+
+    .fd-start, .fd-goal-diag {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      color: var(--white);
+      border-radius: 14px;
+      padding: 14px 20px;
+      text-align: center;
+      font-weight: bold;
+      font-size: clamp(13px, 2.8vw, 15px);
+    }
+
+    .fd-center-arrow {
+      text-align: center;
+      color: var(--green);
+      font-size: 22px;
+      line-height: 1;
+      margin: 5px 0;
+    }
+
+    .fd-right-arrow {
+      text-align: right;
+      color: var(--green);
+      font-size: 22px;
+      line-height: 1;
+      margin: 5px 0;
+      padding-right: 10%;
+    }
+
+    .fd-left-arrow {
+      text-align: left;
+      color: var(--green);
+      font-size: 22px;
+      line-height: 1;
+      margin: 5px 0;
+      padding-left: 10%;
+    }
+
+    .fd-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      align-items: center;
+      gap: 0;
+    }
+
+    .fd-arrow {
+      padding: 0 5px;
+      color: var(--green);
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .fd-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 12px 8px;
+      text-align: center;
+      border: 2px solid var(--green-light);
+      box-shadow: 0 2px 8px rgba(46,122,62,0.1);
+    }
+
+    .fd-card.has-zoom {
+      border-color: var(--green);
+      background: linear-gradient(135deg, var(--white) 0%, var(--beige) 100%);
+    }
+
+    .fd-zoom-badge {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      font-size: 9px;
+      font-weight: bold;
+      padding: 2px 7px;
+      border-radius: 8px;
+      margin-bottom: 4px;
+    }
+
+    .fd-month {
+      font-size: 10px;
+      font-weight: bold;
+      color: var(--green-dark);
+      letter-spacing: 0.02em;
+      margin-bottom: 2px;
+    }
+
+    .fd-icon {
+      font-size: 18px;
+      margin-bottom: 3px;
+    }
+
+    .fd-title {
+      font-size: 10px;
+      font-weight: bold;
+      color: var(--text);
+      line-height: 1.4;
+    }
+
+    .fd-detail-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-light);
+      margin-top: 14px;
     }
 
     /* ===== RESPONSIVE ===== */
@@ -1049,11 +1166,70 @@
   <div class="flow-bg">
     <div class="section">
       <div style="text-align: center; margin-bottom: 20px;">
-        <span style="display: inline-block; background: linear-gradient(135deg, var(--beige) 0%, #fce0e8 100%); color: var(--brown-dark); font-size: clamp(16px, 3.5vw, 20px); font-weight: bold; padding: 12px 28px; border-radius: 50px; border: 2px solid var(--brown-light); letter-spacing: 0.05em;">✨ 今回限りのスペシャルサポート！✨</span>
+        <span style="display: inline-block; background: linear-gradient(135deg, var(--beige) 0%, #c0e8c8 100%); color: var(--brown-dark); font-size: clamp(16px, 3.5vw, 20px); font-weight: bold; padding: 12px 28px; border-radius: 50px; border: 2px solid var(--brown-light); letter-spacing: 0.05em;">✨ 今回限りのスペシャルサポート！✨</span>
       </div>
       <div class="section-label">6ヶ月の歩み</div>
       <h2 class="section-title">教室開業伴奏サポートの<span>進め方</span></h2>
       <div class="divider"></div>
+      <!-- ▼ 図解ロードマップ -->
+      <div class="flow-diagram">
+        <p class="flow-diagram-label">📋 6ヶ月の伴奏サポート全体像</p>
+
+        <div class="fd-start">📩 お申し込み・受講スタート</div>
+        <div class="fd-center-arrow">↓</div>
+
+        <div class="fd-row">
+          <div class="fd-card has-zoom">
+            <div class="fd-zoom-badge">Zoom 40分</div>
+            <div class="fd-month">1ヶ月目</div>
+            <div class="fd-icon">🎥</div>
+            <div class="fd-title">初回個別面談<br>ロードマップ作成</div>
+          </div>
+          <div class="fd-arrow">→</div>
+          <div class="fd-card">
+            <div class="fd-month">2ヶ月目</div>
+            <div class="fd-icon">💭</div>
+            <div class="fd-title">想いの言語化<br>強みを知るワーク</div>
+          </div>
+          <div class="fd-arrow">→</div>
+          <div class="fd-card">
+            <div class="fd-month">3ヶ月目</div>
+            <div class="fd-icon">🎯</div>
+            <div class="fd-title">ターゲット・<br>コンセプト設計</div>
+          </div>
+        </div>
+
+        <div class="fd-right-arrow">↓</div>
+
+        <div class="fd-row">
+          <div class="fd-card has-zoom">
+            <div class="fd-zoom-badge">Zoom 30分</div>
+            <div class="fd-month">6ヶ月目</div>
+            <div class="fd-icon">🏫</div>
+            <div class="fd-title">集客・実践<br>準備完了！</div>
+          </div>
+          <div class="fd-arrow">←</div>
+          <div class="fd-card">
+            <div class="fd-month">5ヶ月目</div>
+            <div class="fd-icon">📱</div>
+            <div class="fd-title">インスタ発信<br>開業準備</div>
+          </div>
+          <div class="fd-arrow">←</div>
+          <div class="fd-card has-zoom">
+            <div class="fd-zoom-badge">Zoom 30分</div>
+            <div class="fd-month">4ヶ月目</div>
+            <div class="fd-icon">📐</div>
+            <div class="fd-title">インスタ設計<br>レッスン構築</div>
+          </div>
+        </div>
+
+        <div class="fd-left-arrow">↓</div>
+
+        <div class="fd-goal-diag">🎉 認定講座修了！教室開業おめでとうございます！</div>
+        <p class="fd-detail-note">↓ 各月の詳細はこちら</p>
+      </div>
+      <!-- ▲ 図解ロードマップ -->
+
       <div class="flow-timeline">
         <div class="flow-item">
           <div class="flow-month">① お申し込み</div>
